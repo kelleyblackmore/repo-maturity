@@ -1,0 +1,20 @@
+[package]
+name = "repoman"
+version = "0.1.0"
+edition = "2021"
+description = "Repository maturity analyzer — offline and AI-enhanced"
+license = "MIT"
+
+[[bin]]
+name = "repoman"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive", "env"] }
+colored = "2"
+reqwest = { version = "0.11", features = ["json"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["full"] }
+walkdir = "2"

@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell($env:PATH = \"$env:USERPROFILE\\\\.cargo\\\\bin;\" + $env:PATH; cargo --version 2>&1)"
+    ]
+  }
+}
